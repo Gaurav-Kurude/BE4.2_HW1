@@ -27,7 +27,7 @@ async function createRestaurant(restaurantData) {
         const saveRestaurant = await restaurant.save();
         return saveRestaurant;
     } catch (error) {
-        console.error('Error creating restaurant', error);
+        throw error
     }
 }
 
